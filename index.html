@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SM Sahabat Mebel — Katalog Furniture Premium</title>
+<meta name="description" content="Sahabat Mebel - Toko furniture terpercaya. Sofa, kursi, meja, lemari, rak, dan kasur berkualitas. Harga terbaik, garansi resmi, gratis ongkir se-Jawa." />
+<meta name="theme-color" content="#8B5E3C" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ============ TOP STRIP ============ -->
+<div class="top-strip">
+  <strong>Gratis Ongkir se-Jawa</strong>
+  <span class="dot">•</span> Garansi 2 Tahun Produk Ready-Stock
+  <span class="dot">•</span> Pengiriman Cepat
+</div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar">
+  <div class="navbar-inner container">
+    <a href="#beranda" class="logo">
+      <span class="logo-badge">SM</span>
+      <span class="logo-text">
+        SM Sahabat Mebel
+        <small>Premium Furniture</small>
+      </span>
+    </a>
+
+    <div class="navbar-search">
+      <span class="icon-search">🔍</span>
+      <input type="text" id="searchInputDesktop" placeholder="Cari sofa, kursi, meja, lemari..." />
+    </div>
+
+    <nav class="navbar-menu">
+      <a href="#beranda">Home</a>
+      <a href="#katalog">Katalog</a>
+      <a href="#promo">Promo</a>
+      <a href="#tentang">About</a>
+      <a href="#kontak">Contact</a>
+    </nav>
+
+    <div class="navbar-actions">
+      <a class="btn-wa-nav" href="https://wa.me/6282335944394?text=Halo%20Sahabat%20Mebel!" target="_blank" rel="noopener">
+        💬 Chat WhatsApp
+      </a>
+      <button class="navbar-toggle" id="navToggle" aria-label="Menu">☰</button>
+    </div>
+  </div>
+
+  <div class="mobile-search">
+    <span class="icon-search">🔍</span>
+    <input type="text" id="searchInputMobile" placeholder="Cari sofa, kursi, meja, lemari..." />
+  </div>
+
+  <nav class="mobile-menu" id="mobileMenu">
+    <a href="#beranda">🏠 Home</a>
+    <a href="#katalog">📦 Katalog</a>
+    <a href="#promo">🏷️ Promo</a>
+    <a href="#tentang">🏢 About</a>
+    <a href="#kontak">📞 Contact</a>
+    <a class="btn-wa-nav" href="https://wa.me/6282335944394?text=Halo%20Sahabat%20Mebel!" target="_blank" rel="noopener">
+      💬 Chat WhatsApp
+    </a>
+  </nav>
+</header>
+
+<!-- ============ BENEFIT BAR ============ -->
+<section class="benefit-bar" id="beranda">
+  <div class="container">
+    <div class="benefit-grid">
+      <div class="benefit-item">
+        <div class="benefit-icon">🚚</div>
+        <div class="benefit-text">
+          <strong>Gratis Ongkir se-Jawa</strong>
+          <span>Pengiriman aman & pemasangan</span>
+        </div>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-icon">🛡️</div>
+        <div class="benefit-text">
+          <strong>Garansi 2 Tahun</strong>
+          <span>Jaminan kualitas setiap produk</span>
+        </div>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-icon">🌿</div>
+        <div class="benefit-text">
+          <strong>Material Premium</strong>
+          <span>Kayu solid, HPL, velvet pilihan</span>
+        </div>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-icon">💬</div>
+        <div class="benefit-text">
+          <strong>Konsultasi Gratis</strong>
+          <span>Chat langsung dengan tim ahli</span>
+        </div>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-icon">⭐</div>
+        <div class="benefit-text">
+          <strong>Rating 4.9/5</strong>
+          <span>Dipercaya 10.000+ pelanggan</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CATALOG SECTION ============ -->
+<section class="catalog-section" id="katalog">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">Koleksi Lengkap</span>
+      <h2 class="section-title">Katalog Produk Kami</h2>
+      <p class="section-desc" style="margin-left:auto;margin-right:auto;text-align:center;">
+        Pilih dari koleksi ready-stock kami — ratusan pilihan furniture berkualitas dengan harga terbaik dan garansi resmi.
+      </p>
+    </div>
+
+    <button class="mobile-filter-toggle" id="openFilterDrawer">
+      ⚙️ Filter Produk
+    </button>
+
+    <div class="catalog-layout">
+      <!-- Filter Sidebar -->
+      <aside class="filter-panel" id="filterPanel">
+        <div class="filter-panel-head">
+          <h3>⚙️ Filter Produk</h3>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <button class="btn-reset" id="resetFilters">Reset Semua</button>
+            <button class="navbar-toggle close-filter-btn" id="closeFilterDrawer">✕</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-group-title">Kategori</div>
+          <div class="filter-options" id="categoryFilters"></div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-group-title">Material</div>
+          <div class="filter-options" id="materialFilters"></div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-group-title">Harga Maks</div>
+          <div class="price-slider-wrap">
+            <div class="price-slider-value">
+              <span>Rp 100K</span>
+              <strong id="priceValue">Rp20.000.000</strong>
+            </div>
+            <input type="range" id="priceRange" min="100000" max="20000000" step="50000" value="20000000" />
+          </div>
+        </div>
+      </aside>
+
+      <div class="filter-overlay" id="filterOverlay"></div>
+
+      <!-- Product Main Area -->
+      <div class="catalog-main">
+        <div class="catalog-toolbar">
+          <span class="catalog-count" id="productCount"><strong>0</strong> produk ditemukan</span>
+          <div class="sort-select-wrap">
+            <label for="sortSelect">Urutkan</label>
+            <select id="sortSelect">
+              <option value="relevansi">Relevansi</option>
+              <option value="harga-rendah">Harga Terendah</option>
+              <option value="harga-tinggi">Harga Tertinggi</option>
+              <option value="rating">Rating Tertinggi</option>
+              <option value="populer">Paling Populer</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Produk akan dirender via JavaScript -->
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROMO SECTION ============ -->
+<section class="promo-section" id="promo">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">Penawaran Terbatas</span>
+      <h2 class="section-title">Promo Spesial Bulan Ini</h2>
+      <p class="section-desc" style="margin-left:auto;margin-right:auto;text-align:center;">
+        Dapatkan furniture impian Anda dengan harga terbaik. Stok terbatas, segera pesan!
+      </p>
+    </div>
+
+    <div class="promo-banner">
+      <div>
+        <span class="promo-flash-tag">⚡ FLASH SALE</span>
+        <h3>Diskon Besar hingga 40% untuk Koleksi Pilihan</h3>
+        <p>Promo berlaku untuk pembelian minimum Rp 2.000.000. Gratis ongkir ke seluruh Jawa!</p>
+        <a class="btn-promo-order" href="https://wa.me/6282335944394?text=Halo%20Sahabat%20Mebel%2C%20saya%20ingin%20tahu%20promo%20yang%20sedang%20berjalan" target="_blank" rel="noopener">
+          🛒 Order via WhatsApp Sekarang
+        </a>
+      </div>
+
+      <div class="countdown-wrap">
+        <div class="countdown-label">⏱ Berakhir dalam</div>
+        <div class="countdown-grid">
+          <div class="countdown-box"><div class="num" id="cdDays">07</div><div class="lbl">Hari</div></div>
+          <div class="countdown-box"><div class="num" id="cdHours">23</div><div class="lbl">Jam</div></div>
+          <div class="countdown-box"><div class="num" id="cdMinutes">59</div><div class="lbl">Menit</div></div>
+          <div class="countdown-box"><div class="num" id="cdSeconds">59</div><div class="lbl">Detik</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT SECTION ============ -->
+<section style="padding:60px 0;" id="tentang">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">Tentang Kami</span>
+      <h2 class="section-title">Spesialis Furniture Premium Indonesia</h2>
+      <p class="section-desc" style="margin-left:auto;margin-right:auto;text-align:center;">
+        Sahabat Mebel berdiri sejak 2014, berfokus pada furniture ready-stock berkualitas tinggi yang dapat dinikmati semua kalangan.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT / FOOTER ============ -->
+<footer class="site-footer" id="kontak">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#beranda" class="logo">
+          <span class="logo-badge">SM</span>
+          <span class="logo-text" style="color:inherit;">SM Sahabat Mebel</span>
+        </a>
+        <p>Spesialis furniture premium ready-stock. Kualitas terjamin, harga terbaik, garansi 2 tahun, gratis ongkir se-Jawa.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="#beranda">Home</a></li>
+          <li><a href="#katalog">Katalog</a></li>
+          <li><a href="#promo">Promo</a></li>
+          <li><a href="#tentang">About</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kontak Kami</h4>
+        <ul>
+          <li>📍 Gresik (Pusat)</li>
+          <li><a href="https://wa.me/6282335944394">0823-3594-4394</a></li>
+          <li>📍 Surabaya (Cabang)</li>
+          <li><a href="https://wa.me/6281232663206">0812-3266-3206</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Sahabat Mebel. All rights reserved.</span>
+      <span>Dibuat dengan ❤️ untuk pelanggan Indonesia</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ FLOATING WHATSAPP BUTTON ============ -->
+<a class="fab-whatsapp" href="https://wa.me/6282335944394?text=Halo%20Sahabat%20Mebel%2C%20saya%20ingin%20konsultasi%20furniture" target="_blank" rel="noopener" aria-label="Chat WhatsApp">
+  💬
+</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>

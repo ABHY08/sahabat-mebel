@@ -1,0 +1,11 @@
+{
+  "name": "sahabat-mebel-katalog",
+  "version": "1.0.0",
+  "description": "Website katalog furniture Sahabat Mebel - HTML, CSS, JavaScript murni (static site)",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve . -l 3000",
+    "start": "npx serve ."
+  },
+  "license": "UNLICENSED"
+}
